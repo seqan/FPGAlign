@@ -55,7 +55,7 @@ CPMDeclarePackage (fmt
 )
 
 # fmindex
-set (FMINDEX_VERSION 1.7.0 CACHE STRING "")
+set (FMINDEX_VERSION 1.7.1 CACHE STRING "")
 CPMDeclarePackage (fmindex
                    NAME fmindex
                    VERSION ${FMINDEX_VERSION} # latest
